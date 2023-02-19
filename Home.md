@@ -12,6 +12,8 @@
 
 [connecting jenkins with kubernetes cluster](https://github.com/sonuprajapati15/jenkins-pipeline/wiki/connecting-jenkins-with-kubernetes-cluster)
 
+[Git basics](https://github.com/sonuprajapati15/cheatsheet/blob/main/git_basics.md)
+
 [kafka cluster setup](https://github.com/sonuprajapati15/jenkins-pipeline/wiki/kafka-cluster-setup)
 
 [jenkins pipeline docs](https://www.jenkins.io/doc/book/pipeline/syntax/)
