@@ -11,3 +11,8 @@
 [How to pull the images from private repository ( nexus ) to k8s kubeadm cluster](https://github.com/sonuprajapati15/jenkins-pipeline/wiki/How-to-pull-the-images-from-private-repository-(-nexus-)-to-k8s-kubeadm-cluster)
 
 [connecting jenkins with kubernetes cluster](https://github.com/sonuprajapati15/jenkins-pipeline/wiki/connecting-jenkins-with-kubernetes-cluster)
+
+[jenkins pipeline docs](https://www.jenkins.io/doc/book/pipeline/syntax/)
+
+[Datree docs](https://hub.datree.io/)
+
