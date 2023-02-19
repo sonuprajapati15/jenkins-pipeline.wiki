@@ -12,6 +12,8 @@
 
 [connecting jenkins with kubernetes cluster](https://github.com/sonuprajapati15/jenkins-pipeline/wiki/connecting-jenkins-with-kubernetes-cluster)
 
+[kafka cluster setup](https://github.com/sonuprajapati15/jenkins-pipeline/wiki/kafka0cluster-setup)
+
 [jenkins pipeline docs](https://www.jenkins.io/doc/book/pipeline/syntax/)
 
 [Datree docs](https://hub.datree.io/)
