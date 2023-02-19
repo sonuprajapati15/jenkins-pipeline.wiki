@@ -20,7 +20,7 @@
      `sudo mkdir -p /data-mount`
 5. Now, mount the disk to the directory we created using the following command.
 
-    `sudo mount -o discard,defaults /dev/sdb /data-mount`
+     `sudo mount -o discard,defaults /dev/sdb /data-mount`
 
 6. If you list the block devices, you will see the mounted disk as shown below.
      
@@ -28,10 +28,11 @@
 
 7. If you want write permissions to this disk for all the users, you can execute the following command. Or, based on the privileges you need for the disk, you can apply the user permissions.
 
-       `sudo chmod a+w /data-mount`
+       sudo chmod a+w /data-mount
 
 8. Check the mounted disk using the following command.
-        `df -h`
+
+        df -h
 
 9. A sample output,
         
@@ -44,14 +45,18 @@ To automount the disk on system start or reboots, you need to add the mount entr
 
 Steps
 1. First, back up the `fstab` file.
+
    `sudo cp /etc/fstab /etc/fstab.backup`
 2. Execute the following command to make a `fstab` entry with the UUID of the disk.
+
    `echo UUID=`sudo blkid -s UUID -o value /dev/sdb` /data-mount ext4 discard,defaults,noatime,nofail 0 2 | sudo tee -a /etc/fstab`
 
 3. Check the UUID of the extra disk
+
     `sudo blkid -s UUID -o value /dev/sdb`
 
 4. Open `fstab` file and check for the new entry for the UUID of the extra disk.
+
     `sudo cat /etc/fstab`
 
 Now, on every reboot, the extra disk will automatically mount to the defined folder based on the fstab entry.
