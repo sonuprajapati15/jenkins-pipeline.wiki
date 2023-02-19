@@ -107,7 +107,7 @@
 4. Allow heap storage with  max 2048mb and min 1024 mb by exporting path
 
         export KAFKA_HEAP_OPTS="-Xmx2048M -Xms1024M"
-5. refer below all 4 server properties for kRaft.
+5. refer [kraft](https://github.com/sonuprajapati15/jenkins-pipeline/tree/main/kafka/kraft) of all 4 server properties for kRaft.
         
 
 ## Extra configuration for server.properties file
