@@ -1,6 +1,5 @@
 ***
 ## Formatting Disk :-
-* wan to store events and Kafka meta data on Attach extra Disk follow this [link](https://github.com/sonuprajapati15/jenkins-pipeline/wiki/Attach-disk-to-vm)
 * In this article, I will explain how to format and mount an extra disk to your compute engine/VM instance if you want to mount attach extra disk `(ignore if you want to go with boot disk)`.
 * By default, the new disks attached during the instance creation cannot be used directly. You need to format and mount it to your instance to put that in use.
 
