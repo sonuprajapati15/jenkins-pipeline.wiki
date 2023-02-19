@@ -1,5 +1,5 @@
 ## Pre-requisite 
- - We need to have Jenkins and sonarqube server up and running (by default Jenkins runs on 8080 and sonarqube at 9000), to install on ubuntu refer [link](https://github.com/DeekshithSN/cheatsheet/blob/master/installtion_guide_ubuntu.md)
+ - We need to have Jenkins and sonarqube server up and running (by default Jenkins runs on 8080 and sonarqube at 9000), to install on ubuntu refer [link](https://github.com/sonuprajapati15/cheatsheet/blob/master/installtion_guide_ubuntu.md)
 
 
 ## Initial setup 
