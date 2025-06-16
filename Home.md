@@ -11,6 +11,7 @@
 [How to pull the images from private repository ( nexus ) to k8s kubeadm cluster](https://github.com/sonuprajapati15/jenkins-pipeline/wiki/How-to-pull-the-images-from-private-repository-(-nexus-)-to-k8s-kubeadm-cluster)
 
 [connecting jenkins with kubernetes cluster](https://github.com/sonuprajapati15/jenkins-pipeline/wiki/connecting-jenkins-with-kubernetes-cluster)
+[sonar coverage](https://community.sonarsource.com/t/coverage-test-data-importing-jacoco-coverage-report-in-xml-format/12151)
 
 [Multi-Threading](https://github.com/sonuprajapati15/jenkins-pipeline/blob/main/multiThreading.md)
 
