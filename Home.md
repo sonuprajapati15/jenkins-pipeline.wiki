@@ -30,5 +30,7 @@
 
 [kubernates learning doc 2](https://www.evernote.com/shard/s512/client/snv?noteGuid=1ac46f47-4a2b-216c-b1d6-34a776b68b5f&noteKey=100de622cb5310adcf85aa59fbb024c2&sn=https%3A%2F%2Fwww.evernote.com%2Fshard%2Fs512%2Fsh%2F1ac46f47-4a2b-216c-b1d6-34a776b68b5f%2F100de622cb5310adcf85aa59fbb024c2&title=Kubernetes%253A)
 
-[sonar coverage](https://community.sonarsource.com/t/coverage-test-data-importing-jacoco-coverage-report-in-xml-format/12151)
+Sonar
+1. [sonar code](https://github.com/SonarSource/sonar-scanning-examples)
+2. [sonar coverage](https://community.sonarsource.com/t/coverage-test-data-importing-jacoco-coverage-report-in-xml-format/12151)
 
